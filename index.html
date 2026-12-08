@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luca Elia</title>
+<meta name="description" content="Luca Elia: ingegnere gestionale tra finanza, strategia e startup. Business & Venture Analyst.">
+<meta property="og:title" content="Luca Elia">
+<meta property="og:description" content="Ingegnere gestionale tra finanza, strategia e startup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luca-elia00.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Figtree:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="salta" href="#chi">Vai al contenuto</a>
+
+<div class="sfondo" aria-hidden="true">
+  <span class="bolla bolla-a1"></span>
+  <span class="bolla bolla-b1"></span>
+  <span class="bolla bolla-a2"></span>
+  <span class="bolla bolla-b2"></span>
+  <span class="bolla bolla-a3"></span>
+  <span class="bolla bolla-h1"></span>
+</div>
+
+<header class="testata" id="testata">
+  <div class="contenitore testata-riga">
+    <a class="logo" href="#chi" id="logo">Luca Elia</a>
+    <nav class="menu pillola-vetro" id="menu" aria-label="Sezioni"></nav>
+    <div class="testata-destra">
+      <div class="lingua pillola-vetro" role="group" aria-label="Lingua / Language">
+        <button type="button" data-lingua="it" aria-pressed="true">IT</button>
+        <button type="button" data-lingua="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="apri-menu pillola-vetro" id="apriMenu" aria-expanded="false" aria-controls="menu">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="solo-lettori" id="apriMenuTesto">Apri il menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="chi" class="sezione hero">
+    <div class="contenitore">
+      <div class="hero-griglia">
+        <div class="hero-testo">
+          <h1 class="hero-nome" id="heroNome">Luca Elia</h1>
+          <p class="hero-motto citazione" id="heroMotto"></p>
+          <p class="hero-intro" id="heroIntro"></p>
+          <p class="hero-chiusura citazione" id="heroChiusura"></p>
+          <div class="hero-azioni">
+            <a class="bottone bottone-pieno" id="heroCv" href="#" target="_blank" rel="noopener"></a>
+            <a class="bottone bottone-vetro" id="heroScrivimi" href="#contatti"></a>
+          </div>
+        </div>
+        <div class="hero-foto">
+          <span class="hero-foto-alone" aria-hidden="true"></span>
+          <div class="hero-foto-cornice" id="heroFoto"></div>
+        </div>
+      </div>
+
+      <div class="rotta" id="rotta"></div>
+      <ol class="rotta-lista" id="rottaLista"></ol>
+      <p class="rotta-aiuto" id="rottaAiuto"></p>
+    </div>
+  </section>
+
+  <section id="formazione" class="sezione">
+    <div class="contenitore">
+      <div class="intestazione" data-sezione="formazione"></div>
+      <div class="esperienze-griglia">
+        <div class="esperienze-elenco" id="formazioneElenco"></div>
+        <article class="scheda esperienze-dettaglio" id="formazioneDettaglio" aria-live="polite"></article>
+      </div>
+      <div class="certificazioni" id="certificazioni"></div>
+    </div>
+  </section>
+
+  <section id="esperienze" class="sezione">
+    <div class="contenitore">
+      <div class="intestazione" data-sezione="esperienze"></div>
+      <div class="esperienze-griglia">
+        <div class="esperienze-elenco" id="esperienzeElenco"></div>
+        <article class="scheda esperienze-dettaglio" id="esperienzeDettaglio" aria-live="polite"></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="progetti" class="sezione">
+    <div class="contenitore">
+      <div class="intestazione" data-sezione="progetti"></div>
+      <div class="tre-colonne" id="progettiGriglia"></div>
+    </div>
+  </section>
+
+  <section id="competenze" class="sezione">
+    <div class="contenitore">
+      <div class="intestazione" data-sezione="competenze"></div>
+      <div class="tre-colonne" id="competenzeGriglia"></div>
+    </div>
+  </section>
+
+  <section id="oltre" class="sezione">
+    <div class="contenitore">
+      <div class="intestazione" data-sezione="oltre"></div>
+      <div class="oltre-layout">
+        <div class="oltre-colonna" id="oltreGriglia"></div>
+        <article class="evento" id="evento-speciale"></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti" class="sezione">
+    <div class="contenitore">
+      <div class="scheda contatti-scheda">
+        <div class="intestazione" data-sezione="contatti"></div>
+        <p class="contatti-testo" id="contattiTesto"></p>
+        <div class="contatti-azioni" id="contattiAzioni"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="piede">
+  <div class="contenitore">© <span id="anno">2026</span> Luca Elia</div>
+</footer>
+
+<script src="contenuti.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
